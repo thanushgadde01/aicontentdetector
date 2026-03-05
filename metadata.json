@@ -1,0 +1,5 @@
+{
+  "name": "AI Content Detective",
+  "description": "A unified AI-generated content detection system for Text, Image, and Video using a Team-of-Experts ensemble approach.",
+  "requestFramePermissions": []
+}
